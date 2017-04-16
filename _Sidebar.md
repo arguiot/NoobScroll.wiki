@@ -1,4 +1,5 @@
 ## Table of content
+* [[Home|home]]
 * [Getting Started](./Getting_Started)
 * [API / Functions](./API)
   - [[Scroll|.scroll()]]
