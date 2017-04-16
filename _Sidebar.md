@@ -7,3 +7,5 @@
   - [[Scroll View|.scrollView()]]
   - [[Scroll To|.scrollTo()]]
   - [[Scroll To Top / Bottom|.scrollToTop() and .scrollToBottom()]]
+  - [[Scroll Relative|.scrollRelative()]]
+  - [[Scroll Progress|.scrollProgress()]]
