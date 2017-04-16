@@ -5,3 +5,5 @@
   - [[Scroll Disable|.scrollDisable()]]
   - [[Scroll Drag|.scrollDrag()]]
   - [[Scroll View|.scrollView()]]
+  - [[Scroll To|.scrollTo()]]
+  - [[Scroll To Top / Bottom|.scrollToTop() and .scrollToBottom()]]
