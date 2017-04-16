@@ -13,3 +13,7 @@ Welcome to the official documentation of NoobScroll, a lightweight jQuery Plugin
   - [[Scroll Disable|.scrollDisable()]]
   - [[Scroll Drag|.scrollDrag()]]
   - [[Scroll View|.scrollView()]]
+  - [[Scroll To|.scrollTo()]]
+  - [[Scroll To Top / Bottom|.scrollToTop() and .scrollToBottom()]]
+  - [[Scroll Relative|.scrollRelative()]]
+  - [[Scroll Progress|.scrollProgress()]]
