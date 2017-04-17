@@ -9,7 +9,7 @@ Welcome to the official documentation of NoobScroll, a lightweight jQuery Plugin
 ## Table of content
 * [Getting Started](./Getting_Started)
 * [API / Functions](./API)
-  - [[Scroll|.scroll()]]
+  - [[Scroll|.scrollMake()]]
   - [[Scroll Disable|.scrollDisable()]]
   - [[Scroll Drag|.scrollDrag()]]
   - [[Scroll View|.scrollView()]]
