@@ -10,3 +10,4 @@ Noob Scroll's goal is to make scrolling easier, faster and more fun for your use
 * [[Scroll To Top / Bottom|.scrollToTop() and .scrollToBottom()]]
 * [[Scroll Relative|.scrollRelative()]]
 * [[Scroll Progress|.scrollProgress()]]
+* [[Scroll On|.scrollOn()]]
