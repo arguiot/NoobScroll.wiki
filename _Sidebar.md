@@ -2,7 +2,7 @@
 * [[Home|home]]
 * [Getting Started](./Getting_Started)
 * [API / Functions](./API)
-  - [[Scroll|.scroll()]]
+  - [[Scroll|.scrollMake()]]
   - [[Scroll Disable|.scrollDisable()]]
   - [[Scroll Drag|.scrollDrag()]]
   - [[Scroll View|.scrollView()]]
