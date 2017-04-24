@@ -18,3 +18,4 @@ Welcome to the official documentation of NoobScroll, a lightweight jQuery Plugin
   - [[Scroll Relative|.scrollRelative()]]
   - [[Scroll Progress|.scrollProgress()]]
   - [[Scroll On|.scrollOn()]]
+  - [[Scroll Speed|.scrollSpeed()]]
