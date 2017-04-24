@@ -11,4 +11,4 @@
   - [[Scroll Relative|.scrollRelative()]]
   - [[Scroll Progress|.scrollProgress()]]
   - [[Scroll On|.scrollOn()]]
-  - [[Scroll Spedd|.scrollSpeed()]]
+  - [[Scroll Speed|.scrollSpeed()]]
